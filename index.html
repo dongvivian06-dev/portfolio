@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vivian Dong - Personal CV</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HEADER / NAVIGATION -->
+      <header class="navbar" id="top">
+        <div class="brand">
+          <span>VD</span>Vivian Dong
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="navlinks">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <!-- HERO / ABOUT SECTION -->
+      <section class="hero" id="about">
+        <article class="profile">
+          <div class="photo">
+            <img src="assets/profile_pic2.jpeg" alt="Profile picture" />
+          </div>
+          <div class="badge">Cyber Security Student</div>
+        </article>
+        <article class="hero-text">
+          <h1>Hi, I'"'"'m Vivian Dong — Cyber Security Student</h1>
+          <p>Focused on foundational cyber security principles, network awareness, and secure application practices. I apply core knowledge in defensive security and ethical approaches.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Contact me</a>
+          </div>
+          <div class="info-grid">
+            <div class="card">
+              <h3>Name</h3>
+              <p>Vivian Dong</p>
+            </div>
+            <div class="card">
+              <h3>Phone</h3>
+              <p>0542800161</p>
+            </div>
+            <div class="card">
+              <h3>Email</h3>
+              <p>dongvivian06@gmail.com</p>
+            </div>
+            <div class="card">
+              <h3>Location</h3>
+              <p>Techiman, Ghana</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section class="section" id="skills">
+        <h2>My Work Skills</h2>
+        <p class="sub">Focused on digital assistant capabilities, programming basics, and productivity tools; I deliver practical solutions with strong collaboration and communication.</p>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h4>Network Fundamentals</h4>
+            <div class="progress">
+              <span data-fill="90%"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h4>Linux Basics</h4>
+            <div class="progress">
+              <span data-fill="88%"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h4>Linux Shell</h4>
+            <div class="progress">
+              <span data-fill="84%"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h4>OSINT</h4>
+            <div class="progress">
+              <span data-fill="82%"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h4>Threat Modeling</h4>
+            <div class="progress">
+              <span data-fill="79%"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h4>Vulnerability Assessment</h4>
+            <div class="progress">
+              <span data-fill="81%"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h4>Incident Response</h4>
+            <div class="progress">
+              <span data-fill="78%"></span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h4>Security Awareness</h4>
+            <div class="progress">
+              <span data-fill="92%"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="section" id="contact">
+        <h2>Contact</h2>
+        <p class="sub">Ready to build something together? Send a message and I'"'"'ll get back to you in 24 hours.</p>
+        <div class="contact-grid">
+          <!-- Contact Information Card -->
+          <div class="card" style="display:grid; grid-template-columns:1fr; gap:.8rem;">
+            <p>
+              <strong>Email:</strong> dongvivian06@gmail.com
+            </p>
+            <p>
+              <strong>Phone:</strong> 0542800161
+            </p>
+            <p>
+              <strong>Location:</strong> Techiman, Ghana
+            </p>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="card" style="margin-top:1rem;">
+            <form id="contact-form" action="#" method="post" style="display:grid; gap:.8rem;">
+              <input type="text" name="name" placeholder="Your Name" required style="padding:.8rem; border-radius:8px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.05); color:#fff;" />
+              <input type="tel" name="number" placeholder="Your Number" required style="padding:.8rem; border-radius:8px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.05); color:#fff;" />
+              <input type="email" name="email" placeholder="Your Email" required style="padding:.8rem; border-radius:8px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.05); color:#fff;" />
+              <textarea name="message" rows="4" placeholder="Your Message" required style="padding:.8rem; border-radius:8px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.05); color:#fff;"></textarea>
+              <button type="submit" class="btn btn-primary" style="width:fit-content;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <h4>Follow</h4>
+            <div class="social">
+              <!-- GitHub Icon -->
+              <a href="#" aria-label="GitHub" class="social-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77 5.44 5.44 0 0 0 3.5 7.64c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 17.13V21"></path></svg>
+              </a>
+
+              <!-- WhatsApp Icon -->
+              <a href="#" aria-label="WhatsApp" class="social-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              </a>
+
+              <!-- TikTok Icon -->
+              <a href="#" aria-label="TikTok" class="social-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+              </a>
+
+              <!-- Gmail Icon -->
+              <a href="#" aria-label="Gmail" class="social-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <p style="color:var(--muted); margin-top:1rem; text-align:center;">© 2026 Vivian Dong. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
