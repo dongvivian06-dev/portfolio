@@ -269,6 +269,70 @@ footer {
   max-width: 680px;
 }
 
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.skill-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid rgba(46, 195, 131, 0.17);
+  border-radius: 20px;
+  padding: 1.4rem;
+  box-shadow: 0 18px 38px rgba(24, 54, 100, 0.08);
+  overflow: hidden;
+}
+
+.skill-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(46, 195, 131, 1), rgba(46, 195, 131, 0.15));
+}
+
+.skill-card-title {
+  position: relative;
+  padding-left: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.skill-card-title h3 {
+  font-size: 1.05rem;
+  color: var(--accent);
+  margin: 0;
+}
+
+.skill-copy {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(46, 195, 131, 0.12);
+  color: #17553c;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border: 1px solid rgba(46, 195, 131, 0.2);
+}
+
 /* ===================================
    SKILLS SECTION
    =================================== */
